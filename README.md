@@ -44,7 +44,7 @@ pairing code:
 1. Start the login in this repo:
 
    ```bash
-   claude mcp login t3    # first run `claude` here once to approve .mcp.json
+   claude mcp login t3
    codex mcp login t3
    opencode mcp auth t3
    ```
@@ -53,7 +53,7 @@ pairing code:
    pairing code, mint one in a terminal:
 
    ```bash
-   t3 auth pairing create --ttl 10m --label "mcp login"
+   t3 auth pairing create
    ```
 
    Paste the short `credential` code it prints. Add `--scope` to narrow the
