@@ -29,10 +29,9 @@ All three point at the same streamable-HTTP endpoint,
 
 ## Quick start
 
-1. Install the `t3` CLI from the T3 Code desktop app's install button (it also
-   lives at `~/.t3/bin/t3`) and keep T3 Code running.
+1. Install the `t3` CLI from the T3 Code desktop app's install button and keep T3 Code running. `Settings > Connections > About > t3 command`
 2. Clone this repo and open it in T3 Code; start a thread there. That thread is
-   the master.
+   the master. `git clone https://github.com/illescasDaniel/master-t3-thread.git`
 3. Connect your client once (next section).
 4. Ask the master thread to list the open threads and delegate.
 
