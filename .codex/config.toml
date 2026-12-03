@@ -1,0 +1,4 @@
+[mcp_servers.t3]
+url = "http://127.0.0.1:3773/mcp"
+startup_timeout_sec = 20
+tool_timeout_sec = 3900
